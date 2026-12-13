@@ -16,7 +16,7 @@ Um cardápio navegável responsivo, com HTML, Tailwind CSS, JavaScript e efeitos
 - Taxa de entrega, horário e região atendida (combinados pelo WhatsApp a cada pedido).
 - Fotografias dos pratos da Edna, caso disponíveis. Até lá, as fotos reais de referência ficam com os créditos no rodapé.
 
-Preços confirmados: **Feijoada da Edna (individual) R$ 24,99** e **Feijoada a Dois (2 pessoas) R$ 44,99**, ambas acompanhadas de arroz e farofa. Esses dois itens aparecem com a etiqueta "PREÇO" no cardápio. Os demais itens e valores ainda são **somente exemplos** (etiqueta "VALOR ILUSTRATIVO"). Nenhuma venda ou pagamento é feito no site.
+Preços confirmados: **Feijoada da Edna (individual) R$ 24,99**, **Feijoada a Dois (2 pessoas) R$ 44,99** e **Panela de Família (até 4 pessoas) R$ 99,00**, todas acompanhadas de arroz e farofa. Esses três itens aparecem com a etiqueta "PREÇO" no cardápio. Os demais itens e valores ainda são **somente exemplos** (etiqueta "VALOR ILUSTRATIVO"). Nenhuma venda ou pagamento é feito no site.
 
 ## Pedidos pelo WhatsApp
 
