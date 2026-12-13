@@ -12,12 +12,12 @@ Um cardápio navegável responsivo, com HTML, Tailwind CSS, JavaScript e efeitos
 ## O que precisa ser confirmado com a Edna antes de publicar
 
 - Nomes e tipos dos pratos efetivamente oferecidos.
-- Porções, acompanhamentos, preços e bebidas reais.
+- Se os demais itens (Panela de Família, extras e bebidas) existem, e com quais preços. A individual e a de 2 pessoas já estão confirmadas.
 - Número de WhatsApp que receberá pedidos (com DDD, sem o 55, ou com 55).
 - Se haverá entrega, taxa, horário e região atendida.
 - Fotografias dos pratos da Edna, caso disponíveis. Até lá, as fotos reais de referência ficam com os créditos no rodapé.
 
-Os preços do projeto são **somente exemplos**. Nenhuma venda ou pagamento é processado automaticamente. O botão de finalizar apenas abre uma mensagem pré-preenchida no WhatsApp depois que o número é configurado; sem número, copia o texto do pedido.
+Preços confirmados: **Feijoada da Edna (individual) R$ 24,99** e **Feijoada a Dois (2 pessoas) R$ 44,99**, ambas acompanhadas de arroz e farofa. Esses dois itens aparecem com a etiqueta "PREÇO" no cardápio. Os demais itens e valores ainda são **somente exemplos** (etiqueta "VALOR ILUSTRATIVO"). Nenhuma venda ou pagamento é processado automaticamente. O botão de finalizar apenas abre uma mensagem pré-preenchida no WhatsApp depois que o número é configurado; sem número, copia o texto do pedido.
 
 ## Tecnologias e arte
 
@@ -25,6 +25,7 @@ Os preços do projeto são **somente exemplos**. Nenhuma venda ou pagamento é p
 - JavaScript sem framework para filtros, busca, sacola, cálculo e personalização.
 - Three.js para detalhes animados em WebGL (com fallback 3D em CSS se o CDN falhar).
 - Design responsivo, animações respeitando a preferência de movimento reduzido, tipografia Fraunces + DM Sans.
+- Ilustração da Edna em versão boneca na seção "Sobre" (`img/edna-boneca.webp`), criada com IA (ChatGPT).
 - Ilustração original de feijoada incorporada no HTML como imagem de segurança para quando as fotos externas não carregarem.
 - Fotografias reais de referência, uma por item do cardápio, usadas sem alterações:
   - Wikimedia Commons, com autor e licença (CC BY, CC BY-SA ou CC0) listados em **Créditos das fotos**, no rodapé da página. As licenças CC BY e CC BY-SA exigem manter esses créditos enquanto as fotos estiverem no ar.
