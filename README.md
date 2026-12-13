@@ -1,6 +1,6 @@
 # Panela da Edna — Feijoada & Afeto
 
-Um cardápio navegável responsivo, com HTML, Tailwind CSS, JavaScript e efeitos 3D. A identidade visual e a ilustração da feijoada foram criadas para este projeto. As fotos externas são ilustrativas.
+Um cardápio navegável responsivo, com HTML, Tailwind CSS, JavaScript e efeitos 3D. A identidade visual e a ilustração da feijoada foram criadas para este projeto. As fotos são reais, de referência (Wikimedia Commons e Pexels), e não são dos pratos da Edna.
 
 ## Como abrir
 
@@ -15,7 +15,7 @@ Um cardápio navegável responsivo, com HTML, Tailwind CSS, JavaScript e efeitos
 - Porções, acompanhamentos, preços e bebidas reais.
 - Número de WhatsApp que receberá pedidos (com DDD, sem o 55, ou com 55).
 - Se haverá entrega, taxa, horário e região atendida.
-- Fotografias dos pratos reais, caso disponíveis. Até lá, considere todas as imagens ilustrativas.
+- Fotografias dos pratos da Edna, caso disponíveis. Até lá, as fotos reais de referência ficam com os créditos no rodapé.
 
 Os preços do projeto são **somente exemplos**. Nenhuma venda ou pagamento é processado automaticamente. O botão de finalizar apenas abre uma mensagem pré-preenchida no WhatsApp depois que o número é configurado; sem número, copia o texto do pedido.
 
@@ -26,7 +26,10 @@ Os preços do projeto são **somente exemplos**. Nenhuma venda ou pagamento é p
 - Three.js para detalhes animados em WebGL (com fallback 3D em CSS se o CDN falhar).
 - Design responsivo, animações respeitando a preferência de movimento reduzido, tipografia Fraunces + DM Sans.
 - Ilustração original de feijoada incorporada no HTML como imagem de segurança para quando as fotos externas não carregarem.
-- Fotografias ilustrativas do Pexels: https://www.pexels.com (licença: https://www.pexels.com/license/ ). Para melhor uso comercial, substituir pelas fotos dos pratos da Edna.
+- Fotografias reais de referência, uma por item do cardápio, usadas sem alterações:
+  - Wikimedia Commons, com autor e licença (CC BY, CC BY-SA ou CC0) listados em **Créditos das fotos**, no rodapé da página. As licenças CC BY e CC BY-SA exigem manter esses créditos enquanto as fotos estiverem no ar.
+  - Pexels (refrigerante lata), licença https://www.pexels.com/license/ .
+  - Para uso comercial, o ideal continua sendo trocar pelas fotos dos pratos da Edna: basta mudar o campo `img` (e `alt`) de cada item em `DEFAULT_PRODUCTS`, e as imagens do topo e da seção "Sobre".
 
 ## Hospedagem
 
