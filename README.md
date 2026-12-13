@@ -13,11 +13,18 @@ Um cardápio navegável responsivo, com HTML, Tailwind CSS, JavaScript e efeitos
 
 - Nomes e tipos dos pratos efetivamente oferecidos.
 - Se os demais itens (Panela de Família, extras e bebidas) existem, e com quais preços. A individual e a de 2 pessoas já estão confirmadas.
-- Número de WhatsApp que receberá pedidos (com DDD, sem o 55, ou com 55).
-- Se haverá entrega, taxa, horário e região atendida.
+- Taxa de entrega, horário e região atendida (combinados pelo WhatsApp a cada pedido).
 - Fotografias dos pratos da Edna, caso disponíveis. Até lá, as fotos reais de referência ficam com os créditos no rodapé.
 
-Preços confirmados: **Feijoada da Edna (individual) R$ 24,99** e **Feijoada a Dois (2 pessoas) R$ 44,99**, ambas acompanhadas de arroz e farofa. Esses dois itens aparecem com a etiqueta "PREÇO" no cardápio. Os demais itens e valores ainda são **somente exemplos** (etiqueta "VALOR ILUSTRATIVO"). Nenhuma venda ou pagamento é processado automaticamente. O botão de finalizar apenas abre uma mensagem pré-preenchida no WhatsApp depois que o número é configurado; sem número, copia o texto do pedido.
+Preços confirmados: **Feijoada da Edna (individual) R$ 24,99** e **Feijoada a Dois (2 pessoas) R$ 44,99**, ambas acompanhadas de arroz e farofa. Esses dois itens aparecem com a etiqueta "PREÇO" no cardápio. Os demais itens e valores ainda são **somente exemplos** (etiqueta "VALOR ILUSTRATIVO"). Nenhuma venda ou pagamento é feito no site.
+
+## Pedidos pelo WhatsApp
+
+- WhatsApp da Edna: **(83) 9661-5966** (`558396615966` em `DEFAULT_CONFIG`). Link direto: https://wa.me/558396615966
+- Na sacola, o cliente informa nome, endereço, bairro, ponto de referência (opcional), forma de pagamento na entrega (Pix, dinheiro com troco ou cartão) e observações.
+- "Enviar pedido pelo WhatsApp" abre a conversa com a Edna já com a mensagem pronta: itens, subtotal, dados de entrega e pagamento, pedindo a confirmação da taxa e do horário.
+- **O pagamento é feito somente na entrega.** O site só expõe o pedido; a entrega é combinada no WhatsApp da Edna.
+- Os dados do cliente ficam salvos apenas no navegador dele (localStorage), para agilizar o próximo pedido.
 
 ## Tecnologias e arte
 
