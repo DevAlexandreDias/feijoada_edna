@@ -1,6 +1,6 @@
 # Panela da Edna — Feijoada & Afeto
 
-Um cardápio navegável responsivo, com HTML, Tailwind CSS, JavaScript e efeitos 3D. A identidade visual e a ilustração da feijoada foram criadas para este projeto. As fotos são reais, de referência (Wikimedia Commons e Pexels), e não são dos pratos da Edna.
+Um cardápio navegável responsivo, com HTML, Tailwind CSS, JavaScript e efeitos 3D. A identidade visual e a ilustração da feijoada foram criadas para este projeto. As fotos são reais, de referência (Wikimedia Commons), e não são dos pratos da Edna.
 
 ## Como abrir
 
@@ -12,11 +12,10 @@ Um cardápio navegável responsivo, com HTML, Tailwind CSS, JavaScript e efeitos
 ## O que precisa ser confirmado com a Edna antes de publicar
 
 - Nomes e tipos dos pratos efetivamente oferecidos.
-- Se os demais itens (Panela de Família, extras e bebidas) existem, e com quais preços. A individual e a de 2 pessoas já estão confirmadas.
 - Taxa de entrega, horário e região atendida (combinados pelo WhatsApp a cada pedido).
 - Fotografias dos pratos da Edna, caso disponíveis. Até lá, as fotos reais de referência ficam com os créditos no rodapé.
 
-Preços confirmados: **Feijoada da Edna (individual) R$ 24,99**, **Feijoada a Dois (2 pessoas) R$ 44,99** e **Panela de Família (até 4 pessoas) R$ 99,00**, todas acompanhadas de arroz e farofa. Esses três itens aparecem com a etiqueta "PREÇO" no cardápio. Os demais itens e valores ainda são **somente exemplos** (etiqueta "VALOR ILUSTRATIVO"). Nenhuma venda ou pagamento é feito no site.
+O cardápio tem duas opções, com preços confirmados: **Feijoada da Edna (individual) R$ 24,99** e **Feijoada a Dois (2 pessoas) R$ 44,99**, ambas acompanhadas de arroz e farofa. Nenhuma venda ou pagamento é feito no site.
 
 ## Pedidos pelo WhatsApp
 
@@ -29,14 +28,13 @@ Preços confirmados: **Feijoada da Edna (individual) R$ 24,99**, **Feijoada a Do
 ## Tecnologias e arte
 
 - HTML5, Tailwind CDN e CSS autoral para o layout.
-- JavaScript sem framework para filtros, busca, sacola, cálculo e personalização.
+- JavaScript sem framework para sacola, cálculo e personalização.
 - Three.js para detalhes animados em WebGL (com fallback 3D em CSS se o CDN falhar).
 - Design responsivo, animações respeitando a preferência de movimento reduzido, tipografia Fraunces + DM Sans.
 - Ilustração da Edna em versão boneca na seção "Sobre" (`img/edna-boneca.webp`), criada com IA (ChatGPT).
 - Ilustração original de feijoada incorporada no HTML como imagem de segurança para quando as fotos externas não carregarem.
 - Fotografias reais de referência, uma por item do cardápio, usadas sem alterações:
   - Wikimedia Commons, com autor e licença (CC BY, CC BY-SA ou CC0) listados em **Créditos das fotos**, no rodapé da página. As licenças CC BY e CC BY-SA exigem manter esses créditos enquanto as fotos estiverem no ar.
-  - Pexels (refrigerante lata), licença https://www.pexels.com/license/ .
   - Para uso comercial, o ideal continua sendo trocar pelas fotos dos pratos da Edna: basta mudar o campo `img` (e `alt`) de cada item em `DEFAULT_PRODUCTS`, e as imagens do topo e da seção "Sobre".
 
 ## Hospedagem
